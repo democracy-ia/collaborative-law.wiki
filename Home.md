@@ -1,24 +1,26 @@
-> <img align="bottom" alt="book" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Documentation for the IA Summit 2018 demo.
+> <img align="bottom" alt="book" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Prototype documentation for the IA Summit 2018 talk "[Architecting Information for an Open Source Citizenry ![external-link][icon-octicon-link-external]](http://www.iasummit.org/talk/architecting-information-open-source-citizenry/)".
 
 ## APIs
 
+> You can review (and modify!) service calls to these APIs in the [democracy-ia: HR 2422 (congress.gov) RunKit ![external-link][icon-octicon-link-external]](https://runkit.com/gregswindle/5a94e679d4f8b60012ed78b8).
+
 ### GitHub REST API v3
 
-- [![radio-tower][icon-octicon-radio-tower] GitHub Developer REST API v3 docs](https://octokit.github.io/rest.js/)
+- [![radio-tower][icon-octicon-radio-tower] GitHub Developer REST API v3 docs ![external-link][icon-octicon-link-external]](https://octokit.github.io/rest.js/)
 
    > Describes the resources that make up the official GitHub REST API v3.
 
-- [![radio-tower][icon-octicon-radio-tower] apidocs](https://octokit.github.io/rest.js/)
+- [![radio-tower][icon-octicon-radio-tower] apidocs ![external-link][icon-octicon-link-external]](https://octokit.github.io/rest.js/)
 
    > REST API for the Node.js client `octokit/rest.js`.
 
-- [![code][icon-octicon-code] `octokit/rest.js`](https://github.com/octokit/rest.js#readme)
+- [![code][icon-octicon-code] `octokit/rest.js` ![external-link][icon-octicon-link-external]](https://github.com/octokit/rest.js#readme)
 
    > GitHub REST API client for Node.js. 
 
 ### ProPublica Congress API
 
-- [![radio-tower][icon-octicon-radio-tower] apidocs](https://projects.propublica.org/api-docs/congress-api/)
+- [![radio-tower][icon-octicon-radio-tower] apidocs ![external-link][icon-octicon-link-external]](https://projects.propublica.org/api-docs/congress-api/)
 
    > Using the Congress API, you can retrieve legislative data from the House of Representatives,
    > the Senate and the Library of Congress. The API, which originated at The New York Times in
@@ -26,15 +28,26 @@
    > congressional activity. This document describes the requests that users can make of the API
    > and the responses that it returns.
 
-- [![question][icon-octicon-question] ProPublica Congress API User Group](https://groups.google.com/a/propublica.org/forum/#!forum/congressapihelp) (Google Group)
+- [![question][icon-octicon-question] ProPublica Congress API User Group ![external-link][icon-octicon-link-external]](https://groups.google.com/a/propublica.org/forum/#!forum/congressapihelp) (Google Group)
 
    > This group is for asking questions about the API, discussing best practices and for
    > notifications about outages and other major changes.
 
-- [![code][icon-octicon-code] `markalexandercastillo/propublica-congress`](https://github.com/markalexandercastillo/propublica-congress)
+- [![code][icon-octicon-code] `markalexandercastillo/propublica-congress` ![external-link][icon-octicon-link-external]](https://github.com/markalexandercastillo/propublica-congress)
 
    > A Node.js client for the ProPublica Congress API .
 
+## Logging
+
+- [![code][icon-octicon-code] `trentm/node-bunyan` ![external-link][icon-octicon-link-external]](https://github.com/trentm/node-bunyan)
+
+   > A simple and fast JSON logging module for Node.js services.
+
+## Analytics
+
+- [![code][icon-octicon-code] `yeoman/insight` ![external-link][icon-octicon-link-external]](https://github.com/yeoman/insight)
+
+   > Node.js module to help you understand how your tool is being used by anonymously reporting usage metrics to Google Analytics.
 
 <!-- ⛔️ Octicon img references ⛔️  -->
 
