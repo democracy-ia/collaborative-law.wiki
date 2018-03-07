@@ -1,4 +1,4 @@
-> Documentation for the IA Summit 2018 demo.
+> <img align="bottom" alt="book" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Documentation for the IA Summit 2018 demo.
 
 ## APIs
 
