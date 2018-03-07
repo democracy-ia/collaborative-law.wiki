@@ -26,6 +26,11 @@
    > congressional activity. This document describes the requests that users can make of the API
    > and the responses that it returns.
 
+- [![question][icon-octicon-question] ProPublica Congress API User Group](https://groups.google.com/a/propublica.org/forum/#!forum/congressapihelp) (Google Group)
+
+   > This group is for asking questions about the API, discussing best practices and for
+   > notifications about outages and other major changes.
+
 - [![code][icon-octicon-code] `markalexandercastillo/propublica-congress`](https://github.com/markalexandercastillo/propublica-congress)
 
    > A Node.js client for the ProPublica Congress API .
