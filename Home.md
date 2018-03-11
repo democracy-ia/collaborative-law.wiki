@@ -1,4 +1,9 @@
 > <img align="bottom" alt="book" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Prototype documentation for the IA Summit 2018 talk "[Architecting Information for an Open Source Citizenry ![external-link][icon-octicon-link-external]](http://www.iasummit.org/talk/architecting-information-open-source-citizenry/)".
+>
+> <img align="bottom" alt="person" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg">
+> <strong>Audience:</strong>
+>
+> <kbd>Engineers</kbd>
 
 ## APIs
 
