@@ -1,4 +1,9 @@
 > <img alt="Checklist" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg" height="50" width="50" align="bottom"> A cheat-sheet for `image/svg+xml` [GitHub Octicons ![External link][icon-octicon-link-external]](https://octicons.github.com/).
+>
+> <img align="bottom" alt="person" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg">
+> <strong>Audience:</strong>
+>
+> <kbd>Designers</kbd> <kbd>Graphic Artists</kbd>
 
 ## Table of contents
 
